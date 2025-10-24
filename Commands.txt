@@ -1,0 +1,10 @@
+git init      - Initializes a new, empty Git repository in the current directory.
+git clone     - Creates a local copy of a remote repository.
+git status    - Shows the state of the working directory and staging area.
+git add       - Moves file changes from the working directory to the staging area.
+git commit    - Saves a snapshot of the staged changes to the repository's history.
+git push      - Uploads local commits to a remote repository.
+git pull      - Fetches changes from a remote and merges them into the current branch.
+git branch    - Lists, creates, or deletes branches.
+git checkout  - Switches between branches or restores files.
+git log       - Displays the commit history of the current branch.
